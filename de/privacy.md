@@ -4,6 +4,10 @@ title: Datenschutzerklärung
 permalink: /de/privacy/
 ---
 
+<p style="text-align: right; font-size: 0.9em; color: #666;">
+🌐 <a href="/skycast-legal/privacy">English</a> · <strong>Deutsch</strong>
+</p>
+
 # Datenschutzerklärung von Skycast
 
 **Zuletzt aktualisiert:** 29. Mai 2026

@@ -4,6 +4,10 @@ title: Privacy Policy
 permalink: /privacy/
 ---
 
+<p style="text-align: right; font-size: 0.9em; color: #666;">
+🌐 <strong>English</strong> · <a href="/skycast-legal/de/privacy">Deutsch</a>
+</p>
+
 # Skycast Privacy Policy
 
 **Last updated:** 29 May 2026

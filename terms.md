@@ -4,6 +4,10 @@ title: Terms of Service
 permalink: /terms/
 ---
 
+<p style="text-align: right; font-size: 0.9em; color: #666;">
+🌐 <strong>English</strong> · <a href="/skycast-legal/de/terms">Deutsch</a>
+</p>
+
 # Skycast Terms of Service
 
 **Last updated:** 29 May 2026
