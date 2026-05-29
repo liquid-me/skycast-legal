@@ -1,0 +1,50 @@
+# GitHub Pages / Jekyll configuration for Skycast Legal pages.
+#
+# This file configures the static-site generator that serves the
+# Privacy Policy and Terms of Service URLs that Skycast references
+# in App Store Connect.
+#
+# Maintenance: keep `version` in sync with last-updated dates in
+# privacy.md / terms.md when you push a material legal change.
+
+title: Skycast — Legal
+description: >-
+  Privacy Policy and Terms of Service for Skycast, the iOS weather
+  wallpaper app.
+url: "https://liquid-me.github.io"
+baseurl: "/skycast-legal"
+
+# Theme — `minima` is GitHub Pages' default. Clean, mobile-friendly,
+# zero-config. If you ever want custom styling, switch to `jekyll-theme-cayman`
+# or vendor your own — but for legal pages the default is intentionally plain.
+theme: minima
+
+# Markdown processor — `kramdown` is GitHub Pages canonical.
+markdown: kramdown
+highlighter: rouge
+
+# Plugins required by GitHub Pages.
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# SEO defaults — not critical for legal pages but a small ASO boost
+# when Apple or search engines crawl the URLs.
+author: Skycast
+twitter:
+  username: ""
+  card: summary
+
+# Exclude files that should not be served publicly.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+# Permalink structure — produces clean URLs:
+#   /privacy           → privacy.md
+#   /terms             → terms.md
+#   /de/privacy        → de/privacy.md
+#   /de/terms          → de/terms.md
+permalink: pretty
